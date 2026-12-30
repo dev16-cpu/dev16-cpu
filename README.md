@@ -31,6 +31,16 @@
 
 **[Try the app ↗](https://project-recommender-uwd5.onrender.com/)** &nbsp; · &nbsp; [View the repository](https://github.com/dev16-cpu/Project_Recommender) &nbsp; · &nbsp; [See how the server generates a plan](https://github.com/dev16-cpu/Project_Recommender/blob/main/server.js)
 
+### Microsoft certifications
+
+<p align="center">
+<a href="https://www.certiport.com/portal/Pages/PrintTranscriptInfo.aspx?action=Cert&amp;id=455&amp;cvid=i8prIW+abChLbMtcxoXv+w==" title="View AI-900 credential"><picture><source media="(max-width: 680px)" srcset="./assets/ai-900-compact.svg"><img src="./assets/ai-900.svg" width="49%" alt="Microsoft Certified: Azure AI Fundamentals (AI-900)"></picture></a>&nbsp;<a href="https://www.certiport.com/portal/Pages/PrintTranscriptInfo.aspx?action=Cert&amp;id=456&amp;cvid=L6z7+HRLY0uJse4PzNnTXQ==" title="View DP-900 credential"><picture><source media="(max-width: 680px)" srcset="./assets/dp-900-compact.svg"><img src="./assets/dp-900.svg" width="49%" alt="Microsoft Certified: Azure Data Fundamentals (DP-900)"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://learn.microsoft.com/en-us/users/devgangwar-6365/credentials/320ca694f7cb65a9" title="View AZ-104 credential"><picture><source media="(max-width: 680px)" srcset="./assets/az-104-compact.svg"><img src="./assets/az-104.svg" width="49%" alt="Microsoft Certified: Azure Administrator Associate (AZ-104)"></picture></a>&nbsp;<a href="https://www.certiport.com/portal/Pages/PrintTranscriptInfo.aspx?action=Cert&amp;id=414&amp;cvid=ijSjGyCr9lMFSOAeL8NQAQ==" title="View AZ-900 credential"><picture><source media="(max-width: 680px)" srcset="./assets/az-900-compact.svg"><img src="./assets/az-900.svg" width="49%" alt="Microsoft Certified: Azure Fundamentals (AZ-900)"></picture></a>
+</p>
+
 ### More to explore
 
 **Java** &nbsp; [LeetCode by topic](https://github.com/dev16-cpu/LeetCode) · [BridgeLabz exercises](https://github.com/dev16-cpu/BridgeLabz-2415500146-Training) · [JDBC student project](https://github.com/dev16-cpu/BridgeLabz-2415500146-Training/tree/mini-project/mini_project/jdbcStudent)
