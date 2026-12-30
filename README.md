@@ -1,6 +1,13 @@
 <img src="./assets/header.svg" width="100%" alt="Dev Gangwar · AI apps, web development and Arduino">
 
-### University mini-projects
+### Tech stack
+
+<picture>
+  <source media="(max-width: 680px)" srcset="./assets/stack-compact.svg">
+  <img src="./assets/stack.svg" width="100%" alt="Python, C, Java, JavaScript, React, Node.js, MongoDB and MySQL">
+</picture>
+
+### Mini-projects at GLA University, Mathura
 
 <p align="center">
 <a href="https://github.com/rachitxcodes/Healthmate-AI-mini-project"><picture><source media="(max-width: 680px)" srcset="./assets/healthmate-compact.svg"><img src="./assets/healthmate.svg" width="49%" alt="HealthMate AI — plain-language summaries of lab reports"></picture></a>&nbsp;<a href="https://github.com/Raushan-Gupta1239/3d-eyewear-fitting"><picture><source media="(max-width: 680px)" srcset="./assets/eyewear-compact.svg"><img src="./assets/eyewear.svg" width="49%" alt="3D Eyewear Fitting — custom frames from facial landmarks"></picture></a>
