@@ -10,6 +10,14 @@ Type in a few skills or pick a field and difficulty level. The app suggests proj
 
 `JavaScript` `Node.js` `Express` `ASI:One`
 
+### University mini-projects
+
+**[HealthMate AI](https://github.com/rachitxcodes/Healthmate-AI-mini-project)**  
+A web app that uses optical character recognition (OCR) to extract values from medical reports and AI to explain them in plain language.
+
+**[3D Eyewear Fitting](https://github.com/Raushan-Gupta1239/3d-eyewear-fitting)**  
+A virtual fitting tool that maps facial landmarks from a webcam image or uploaded photo, then uses those measurements to generate a 3D eyeglass frame.
+
 ### Explore my work
 
 | Area | Projects |
