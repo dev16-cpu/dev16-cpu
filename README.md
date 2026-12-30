@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 680px)" srcset="./assets/header-compact.svg">
-  <img src="./assets/header.svg" width="100%" alt="Dev Gangwar | B.Tech CSE (AI &amp; ML) at GLA University, Mathura | Artificial Intelligence and Machine Learning">
+  <img src="./assets/header.svg?v=917b8c5f" width="100%" alt="Dev Gangwar | B.Tech CSE (AI &amp; ML) at GLA University, Mathura | Artificial Intelligence and Machine Learning">
 </picture>
 
 <p align="center">
