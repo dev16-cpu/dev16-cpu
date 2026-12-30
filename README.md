@@ -1,5 +1,9 @@
 <img src="./assets/header.svg" width="100%" alt="Dev Gangwar · AI apps, web development and Arduino">
 
+<p align="center">
+<a href="https://www.linkedin.com/in/dev-gangwar-3552333a1/"><img src="./assets/linkedin.svg" alt="LinkedIn profile" width="130"></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/Dev_Gangwar_/"><img src="./assets/leetcode.svg" alt="LeetCode profile" width="130"></a>
+</p>
+
 ### Tech stack
 
 <picture>
